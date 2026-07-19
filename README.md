@@ -15,7 +15,7 @@ A simple command-line password generator built in Python. This project generates
 - Supports special characters
 - User-friendly command-line interface
 
-## Technologies Used
+## Tech Used
 	
 - Python 3
 
