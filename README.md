@@ -1,34 +1,52 @@
 # Password Generator
 
-A beginner-friendly Python project created to practice randomisation, user input, and string manipulation.
-
-## About
-
-A simple command-line password generator built in Python. This project generates secure, random passwords based on user-defined preferences such as password length and the types of characters to include.
+A small command-line password generator written in Python. Choose a password length and decide whether to include letters, numbers, and special characters.
 
 ## Features
 
-- Generate random passwords
-- Customisable password lengths
-- Supports uppercase and lowercase letters
-- Supports numbers
-- Supports special characters
-- User-friendly command-line interface
+- Choose the desired password length.
+- Include uppercase and lowercase letters.
+- Optionally include digits.
+- Optionally include special characters: `@ # $ % ^ & *`.
+- Generate a password using a random selection from the enabled character groups.
 
-## Tech Used
-	
+## Requirements
+
 - Python 3
 
-## What I Learned
+The project uses only Python's standard library (`random` and `string`).
 
-While building this project, I practiced:
+## Run
 
-- Working with Python's 'random' module
-- Using lists and strings
-- Taking and validating user input
-- Writing modular, reusable code
-- Problem-solving and program logic
+Clone the repository:
 
-## Author
+```bash
+git clone https://github.com/Thota-Yatin-123/password-generator.git
+cd password-generator
+```
 
-**Thota Yatin**
+Run the script:
+
+```bash
+python3 PasswordGenerator.py
+```
+
+Follow the prompts to enter a password length and choose which character groups to include. Enter `Y` or `N` for each option. The generated password is printed in the terminal.
+
+## How it works
+
+The script builds a list of enabled character groups, then uses `random.choice()` to select a group and a character from that group for each position in the password.
+
+## Limitations
+
+- At least one character group must be enabled.
+- The script expects a valid positive integer for the password length.
+- Character-group selection is random, so it does not guarantee that every enabled group appears in the result.
+- Python's `random` module is not designed for cryptographic use. Do not rely on this project to generate passwords for sensitive accounts.
+
+## Concepts practised
+
+- Python input and basic validation
+- Strings, lists, and loops
+- The `random` and `string` modules
+- Building program behaviour from user-selected options
